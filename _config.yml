@@ -46,11 +46,8 @@ url: https://gudfish.github.io
 permalink: /:title/
 
 # Gitalk
-gitalk:
-  clientID: Ov23liwWde1xuqCVDYQd
-  clientSecret: 4578eb1eeaf5c8abd8216b2066ab9e4639ee6302
-  repo: gudfish.github.io
-  owner: gudfish
+# Disabled: Gitalk requires an OAuth client secret in the browser.
+gitalk: false
 
 # The release of Jekyll Now
 version: v1.2.0
